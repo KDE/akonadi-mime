@@ -80,6 +80,8 @@ set(akonadimime_SRCS
     sentactionattribute.cpp
     sentbehaviourattribute.cpp
     messagequeuejob.cpp
+    messagequeuebatchjob.cpp
+    messagequeuebatchjob.h
     outboxactions.cpp
     filteractionjob.cpp
     filteractionjob_p.h
@@ -184,6 +186,7 @@ ecm_generate_headers(AkonadiMime_CamelCase_HEADERS
     StandardMailActionManager
     DispatcherInterface
     MessageQueueJob
+    MessageQueueBatchJob
     TransportAttribute
     SentBehaviourAttribute
     DispatchModeAttribute

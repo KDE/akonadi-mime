@@ -6,14 +6,9 @@
 
 #include "messagequeuejob.h"
 
-#include "akonadi_mime_debug.h"
-#include <KLocalizedString>
+#include "messagequeuebatchjob.h"
 
 #include <Akonadi/Item>
-#include <Akonadi/ItemCreateJob>
-#include <Akonadi/MessageFlags>
-#include <Akonadi/SpecialMailCollections>
-#include <Akonadi/SpecialMailCollectionsRequestJob>
 
 using namespace Akonadi;
 using namespace KMime;
@@ -37,90 +32,7 @@ public:
     SentBehaviourAttribute sentBehaviourAttribute;
     SentActionAttribute sentActionAttribute;
     AddressAttribute addressAttribute;
-    bool started = false;
-
-    /**
-      Returns true if this message has everything it needs and is ready to be
-      sent.
-    */
-    [[nodiscard]] bool validate() const;
-
-    // slot
-    void outboxRequestResult(KJob *job);
 };
-
-bool MessageQueueJobPrivate::validate() const
-{
-    if (!message) {
-        q->setError(KJob::UserDefinedError);
-        q->setErrorText(i18n("Empty message."));
-        q->emitResult();
-        return false;
-    }
-
-    if ((addressAttribute.to().count() + addressAttribute.cc().count() + addressAttribute.bcc().count()) == 0) {
-        q->setError(KJob::UserDefinedError);
-        q->setErrorText(i18n("Message has no recipients."));
-        q->emitResult();
-        return false;
-    }
-
-    if (sentBehaviourAttribute.sentBehaviour() == SentBehaviourAttribute::MoveToCollection && !(sentBehaviourAttribute.moveToCollection().isValid())) {
-        q->setError(KJob::UserDefinedError);
-        q->setErrorText(i18n("Message has invalid sent-mail folder."));
-        q->emitResult();
-        return false;
-    } else if (sentBehaviourAttribute.sentBehaviour() == SentBehaviourAttribute::MoveToDefaultSentCollection) {
-        // TODO require SpecialMailCollections::SentMail here?
-    }
-
-    return true; // all ok
-}
-
-void MessageQueueJobPrivate::outboxRequestResult(KJob *job)
-{
-    Q_ASSERT(!started);
-    started = true;
-
-    if (job->error()) {
-        qCritical() << "Failed to get the Outbox folder:" << job->error() << job->errorString();
-        q->setError(job->error());
-        q->emitResult();
-        return;
-    }
-
-    if (!validate()) {
-        // The error has been set; the result has been emitted.
-        return;
-    }
-
-    auto requestJob = qobject_cast<SpecialMailCollectionsRequestJob *>(job);
-    if (!requestJob) {
-        return;
-    }
-
-    // Create item.
-    Item item;
-    item.setMimeType(QStringLiteral("message/rfc822"));
-    item.setPayload<std::shared_ptr<Message>>(message);
-
-    // Set attributes.
-    item.addAttribute(addressAttribute.clone());
-    item.addAttribute(dispatchModeAttribute.clone());
-    item.addAttribute(sentBehaviourAttribute.clone());
-    item.addAttribute(sentActionAttribute.clone());
-    item.addAttribute(transportAttribute.clone());
-
-    Akonadi::MessageFlags::copyMessageFlags(*message, item);
-    // Set flags.
-    item.setFlag(Akonadi::MessageFlags::Queued);
-
-    // Store the item in the outbox.
-    const Collection collection = requestJob->collection();
-    Q_ASSERT(collection.isValid());
-    auto cjob = new ItemCreateJob(item, collection); // job autostarts
-    q->addSubjob(cjob);
-}
 
 MessageQueueJob::MessageQueueJob(QObject *parent)
     : KCompositeJob(parent)
@@ -167,12 +79,17 @@ void MessageQueueJob::setMessage(const std::shared_ptr<Message> &message)
 
 void MessageQueueJob::start()
 {
-    auto rjob = new SpecialMailCollectionsRequestJob(this);
-    rjob->requestDefaultCollection(SpecialMailCollections::Outbox);
-    connect(rjob, &SpecialMailCollectionsRequestJob::result, this, [this](KJob *job) {
-        d->outboxRequestResult(job);
-    });
-    rjob->start();
+    Item item;
+    item.setPayload<std::shared_ptr<Message>>(d->message);
+    item.addAttribute(d->addressAttribute.clone());
+    item.addAttribute(d->dispatchModeAttribute.clone());
+    item.addAttribute(d->sentBehaviourAttribute.clone());
+    item.addAttribute(d->sentActionAttribute.clone());
+    item.addAttribute(d->transportAttribute.clone());
+    auto batch = new MessageQueueBatchJob(this);
+    batch->setMessages({item});
+    addSubjob(batch);
+    batch->start();
 }
 
 void MessageQueueJob::slotResult(KJob *job)
