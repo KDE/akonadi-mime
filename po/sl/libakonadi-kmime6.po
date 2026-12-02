@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:11+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2024-11-16 07:07+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -109,17 +109,28 @@ msgctxt "@label No size available"
 msgid "-"
 msgstr "–"
 
-#: messagequeuejob.cpp:56
+#: messagequeuebatchjob.cpp:76
+#, kde-format
+msgid "No messages to queue."
+msgstr ""
+
+#: messagequeuebatchjob.cpp:97
 #, kde-format
 msgid "Empty message."
 msgstr "Prazno sporočilo."
 
-#: messagequeuejob.cpp:63
+#: messagequeuebatchjob.cpp:99
 #, kde-format
 msgid "Message has no recipients."
 msgstr "Sporočilo nima naslovnikov."
 
-#: messagequeuejob.cpp:70
+#: messagequeuebatchjob.cpp:101
+#, fuzzy, kde-format
+#| msgid "Message has no recipients."
+msgid "Message has no transport."
+msgstr "Sporočilo nima naslovnikov."
+
+#: messagequeuebatchjob.cpp:103
 #, kde-format
 msgid "Message has invalid sent-mail folder."
 msgstr "Sporočilo ima neveljavno mapo poslanih sporočil."

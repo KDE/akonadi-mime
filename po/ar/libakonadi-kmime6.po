@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:11+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2025-08-03 11:13+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -106,17 +106,28 @@ msgctxt "@label No size available"
 msgid "-"
 msgstr "-"
 
-#: messagequeuejob.cpp:56
+#: messagequeuebatchjob.cpp:76
+#, kde-format
+msgid "No messages to queue."
+msgstr ""
+
+#: messagequeuebatchjob.cpp:97
 #, kde-format
 msgid "Empty message."
 msgstr "رسالة فارغة."
 
-#: messagequeuejob.cpp:63
+#: messagequeuebatchjob.cpp:99
 #, kde-format
 msgid "Message has no recipients."
 msgstr "الرسالة بلا مستلمين."
 
-#: messagequeuejob.cpp:70
+#: messagequeuebatchjob.cpp:101
+#, fuzzy, kde-format
+#| msgid "Message has no recipients."
+msgid "Message has no transport."
+msgstr "الرسالة بلا مستلمين."
+
+#: messagequeuebatchjob.cpp:103
 #, kde-format
 msgid "Message has invalid sent-mail folder."
 msgstr "الرسالة لديها مجلد إرسال غير صحيح."

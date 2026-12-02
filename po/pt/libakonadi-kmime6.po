@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-kmime\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:11+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2023-04-03 09:39+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -103,17 +103,28 @@ msgctxt "@label No size available"
 msgid "-"
 msgstr "-"
 
-#: messagequeuejob.cpp:56
+#: messagequeuebatchjob.cpp:76
+#, kde-format
+msgid "No messages to queue."
+msgstr ""
+
+#: messagequeuebatchjob.cpp:97
 #, kde-format
 msgid "Empty message."
 msgstr "A mensagem está vazia."
 
-#: messagequeuejob.cpp:63
+#: messagequeuebatchjob.cpp:99
 #, kde-format
 msgid "Message has no recipients."
 msgstr "A mensagem não tem destinatários."
 
-#: messagequeuejob.cpp:70
+#: messagequeuebatchjob.cpp:101
+#, fuzzy, kde-format
+#| msgid "Message has no recipients."
+msgid "Message has no transport."
+msgstr "A mensagem não tem destinatários."
+
+#: messagequeuebatchjob.cpp:103
 #, kde-format
 msgid "Message has invalid sent-mail folder."
 msgstr "A mensagem tem uma pasta 'enviado' inválida."

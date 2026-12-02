@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libakonadi-kmime6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:11+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2024-12-23 15:57+0100\n"
 "Last-Translator: Johannes Obermayr <johannesobermayr@gmx.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -106,17 +106,28 @@ msgctxt "@label No size available"
 msgid "-"
 msgstr "-"
 
-#: messagequeuejob.cpp:56
+#: messagequeuebatchjob.cpp:76
+#, kde-format
+msgid "No messages to queue."
+msgstr ""
+
+#: messagequeuebatchjob.cpp:97
 #, kde-format
 msgid "Empty message."
 msgstr "Leere Nachricht."
 
-#: messagequeuejob.cpp:63
+#: messagequeuebatchjob.cpp:99
 #, kde-format
 msgid "Message has no recipients."
 msgstr "Die Nachricht enthält keine Empfänger."
 
-#: messagequeuejob.cpp:70
+#: messagequeuebatchjob.cpp:101
+#, fuzzy, kde-format
+#| msgid "Message has no recipients."
+msgid "Message has no transport."
+msgstr "Die Nachricht enthält keine Empfänger."
+
+#: messagequeuebatchjob.cpp:103
 #, kde-format
 msgid "Message has invalid sent-mail folder."
 msgstr "Die Nachricht hat einen ungültigen Ordner für gesendete Nachrichten."
