@@ -131,7 +131,7 @@ void MessageQueueBatchJob::start()
             MessageFlags::copyMessageFlags(*message, item);
             item.setFlag(MessageFlags::Queued);
 
-	    // Store the item in the outbox.
+            // Store the item in the outbox.
             auto create = new ItemCreateJob(item, request->collection(), transaction);
             connect(create, &KJob::result, this, [this, create](KJob *result) {
                 if (!result->error()) {
