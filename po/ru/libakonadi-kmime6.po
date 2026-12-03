@@ -11,8 +11,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:08+0000\n"
-"PO-Revision-Date: 2025-03-31 14:47+0300\n"
-"Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
+"PO-Revision-Date: 2026-12-02 07:47+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -113,7 +113,7 @@ msgstr "—"
 #: messagequeuebatchjob.cpp:76
 #, kde-format
 msgid "No messages to queue."
-msgstr ""
+msgstr "Нет писем для постановки в очередь."
 
 #: messagequeuebatchjob.cpp:97
 #, kde-format
@@ -126,10 +126,9 @@ msgid "Message has no recipients."
 msgstr "В письме не указаны получатели."
 
 #: messagequeuebatchjob.cpp:101
-#, fuzzy, kde-format
-#| msgid "Message has no recipients."
+#, kde-format
 msgid "Message has no transport."
-msgstr "В письме не указаны получатели."
+msgstr "Для письма не указан способ отправки."
 
 #: messagequeuebatchjob.cpp:103
 #, kde-format
