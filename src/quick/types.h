@@ -3,12 +3,10 @@
 
 #pragma once
 
+#include <QQmlEngine>
 #include <qqmlregistration.h>
 
 #include "../specialmailcollections.h"
-
-class QQmlEngine;
-class QJSEngine;
 
 namespace Akonadi
 {
@@ -25,7 +23,9 @@ class SpecialMailCollectionsForeign : public QObject
 public:
     static Akonadi::SpecialMailCollections *create(QQmlEngine *, QJSEngine *)
     {
-        return Akonadi::SpecialMailCollections::self();
+        auto *collections = Akonadi::SpecialMailCollections::self();
+        QQmlEngine::setObjectOwnership(collections, QQmlEngine::CppOwnership);
+        return collections;
     }
 };
 }
