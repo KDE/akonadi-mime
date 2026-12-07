@@ -26,13 +26,19 @@ class AKONADI_MIME_EXPORT MessageModel : public Akonadi::EntityTreeModel
 public:
     /*!
       Column types.
+
+      \value Subject Subject column.
+      \value Sender Sender column.
+      \value Receiver Receiver column.
+      \value Date Date column.
+      \value Size Size column.
     */
     enum Column {
-        Subject, /*!< Subject column. */
-        Sender, /*!< Sender column. */
-        Receiver, /*!< Receiver column. */
-        Date, /*!< Date column. */
-        Size /*!< Size column. */
+        Subject,
+        Sender,
+        Receiver,
+        Date,
+        Size
     };
 
     /*!

@@ -41,6 +41,8 @@ class AKONADI_MIME_EXPORT MessageQueueBatchJob : public KCompositeJob
 public:
     /*! Creates a batch job. Call start() after setting the messages. */
     explicit MessageQueueBatchJob(QObject *parent = nullptr);
+    /*!
+     */
     ~MessageQueueBatchJob() override;
 
     /*! Sets the \a messages to queue. Must be called before start(). */
@@ -81,9 +83,13 @@ public:
     */
     SentActionAttribute &sentActionAttribute();
 
+    /*!
+     */
     void start() override;
 
 protected Q_SLOTS:
+    /*!
+     */
     void slotResult(KJob *job) override;
 
 private:
