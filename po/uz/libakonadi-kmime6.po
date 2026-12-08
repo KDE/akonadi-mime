@@ -1,0 +1,672 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libakonadi-kmime6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: emptytrashcommand.cpp:46
+#, kde-format
+msgctxt "@title:window"
+msgid "Empty Trash"
+msgstr "Çiqindi qutisini tozalaş"
+
+#: emptytrashcommand.cpp:47
+#, kde-format
+msgid "Are you sure you want to empty the trash folders of all accounts?"
+msgstr ""
+"Haqiqatan ham barça hisoblarning savatça jildlarini tozalaşni xohlaysizmi?"
+
+#: markascommand.cpp:120
+#, kde-format
+msgid ""
+"Are you sure you want to mark all messages in this folder and all its "
+"subfolders?"
+msgstr ""
+"Haqiqatan ham uşbu jild va uning barça quyi jildlaridagi barça xabarlarni "
+"belgilaşni xohlaysizmi?"
+
+#: markascommand.cpp:121
+#, kde-format
+msgctxt "@title:window"
+msgid "Mark All Recursively"
+msgstr "Barçasini rekursiv belgilaş"
+
+#: markascommand.cpp:122
+#, kde-format
+msgctxt "@action:button"
+msgid "Mark All"
+msgstr "Barçasini belgilaş"
+
+#: messagemodel.cpp:31
+msgctxt "@title:column, message (e.g. email) subject"
+msgid "Subject"
+msgstr "Mavzu"
+
+#: messagemodel.cpp:32
+msgctxt "@title:column, sender of message (e.g. email)"
+msgid "Sender"
+msgstr "Yuboruvçi"
+
+#: messagemodel.cpp:33
+msgctxt "@title:column, receiver of message (e.g. email)"
+msgid "Receiver"
+msgstr "Qabul qiluvçi"
+
+#: messagemodel.cpp:34
+msgctxt "@title:column, message (e.g. email) timestamp"
+msgid "Date"
+msgstr "Sana"
+
+#: messagemodel.cpp:35
+msgctxt "@title:column, message (e.g. email) size"
+msgid "Size"
+msgstr "Ölçami"
+
+#: messagemodel.cpp:68
+#, kde-format
+msgctxt "@label Alternative text when email subject is missing"
+msgid "(No subject)"
+msgstr "(Mavzusiz)"
+
+#: messagemodel.cpp:74
+#, kde-format
+msgctxt "@label Alternative text when email sender is missing"
+msgid "(No sender)"
+msgstr "(Yuboruvçisiz)"
+
+#: messagemodel.cpp:80
+#, kde-format
+msgctxt "@label Alternative text when email recipient is missing"
+msgid "(No receiver)"
+msgstr "(Qabul qiluvçisiz)"
+
+#: messagemodel.cpp:86
+#, kde-format
+msgctxt "@label Alternative text when email date/time is missing"
+msgid "(No date)"
+msgstr "(Sanasiz)"
+
+#: messagemodel.cpp:91
+#, kde-format
+msgctxt "@label No size available"
+msgid "-"
+msgstr "-"
+
+#: messagequeuebatchjob.cpp:76
+#, kde-format
+msgid "No messages to queue."
+msgstr "Navbatga qöyiş uçun xabarlar yöq."
+
+#: messagequeuebatchjob.cpp:97
+#, kde-format
+msgid "Empty message."
+msgstr "Böş xabar."
+
+#: messagequeuebatchjob.cpp:99
+#, kde-format
+msgid "Message has no recipients."
+msgstr "Xabarning qabul qiluvçilari yöq."
+
+#: messagequeuebatchjob.cpp:101
+#, kde-format
+msgid "Message has no transport."
+msgstr "Xabarda uzatiş vositasi yöq."
+
+#: messagequeuebatchjob.cpp:103
+#, kde-format
+msgid "Message has invalid sent-mail folder."
+msgstr "Xabarda yaroqsiz yuborilgan xatlar jildi bor."
+
+#: removeduplicatesjob.cpp:42
+#, kde-format
+msgid "Retrieving items…"
+msgstr "Elementlar olinmoqda…"
+
+#: removeduplicatesjob.cpp:60
+#, kde-format
+msgid "Searching for duplicates…"
+msgstr "Dublikatlar qidirilmoqda…"
+
+#: removeduplicatesjob.cpp:119
+#, kde-format
+msgid "Removing duplicates…"
+msgstr "Dublikatlar olib taşlanmoqda…"
+
+#: specialmailcollections.cpp:121
+#, kde-format
+msgctxt "local mail folder"
+msgid "inbox"
+msgstr "kiruvçi"
+
+#: specialmailcollections.cpp:124
+#, kde-format
+msgctxt "local mail folder"
+msgid "outbox"
+msgstr "çiquvçi"
+
+#: specialmailcollections.cpp:127
+#, kde-format
+msgctxt "local mail folder"
+msgid "sent-mail"
+msgstr "yuborilganlar"
+
+#: specialmailcollections.cpp:130
+#, kde-format
+msgctxt "local mail folder"
+msgid "trash"
+msgstr "savatça"
+
+#: specialmailcollections.cpp:133
+#, kde-format
+msgctxt "local mail folder"
+msgid "drafts"
+msgstr "qoralamalar"
+
+#: specialmailcollections.cpp:136
+#, kde-format
+msgctxt "local mail folder"
+msgid "templates"
+msgstr "şablonlar"
+
+#: specialmailcollections.cpp:139
+#, kde-format
+msgctxt "local mail folder"
+msgid "spam"
+msgstr "spam"
+
+#: specialmailcollectionsrequestjob.cpp:49
+#, kde-format
+msgctxt "local mail folder"
+msgid "Local Folders"
+msgstr "Mahalliy jildlar"
+
+#: standardmailactionmanager.cpp:115
+#, kde-format
+msgid "Add Folder…"
+msgstr "Jild qöşiş…"
+
+#: standardmailactionmanager.cpp:116 standardmailactionmanager.cpp:117
+#, kde-format
+msgid "Add a new folder to the currently selected account."
+msgstr "Hozirda tanlangan hisobga yangi jild qöşiş."
+
+#: standardmailactionmanager.cpp:119
+#, kde-format
+msgctxt "@title:window"
+msgid "New Folder"
+msgstr "Yangi jild"
+
+#: standardmailactionmanager.cpp:123
+#, kde-format
+msgid "Could not create folder: %1"
+msgstr "Jild yaratib bölmadi: %1"
+
+#: standardmailactionmanager.cpp:125
+#, kde-format
+msgid "Folder creation failed"
+msgstr "Jild yaratiş amalga oşmadi"
+
+#: standardmailactionmanager.cpp:129
+#, kde-format
+msgid "Copy Folder"
+msgid_plural "Copy %1 Folders"
+msgstr[0] "Jildni nusxalaş"
+msgstr[1] "%1 ta jildni nusxalaş"
+
+#: standardmailactionmanager.cpp:130 standardmailactionmanager.cpp:131
+#, kde-format
+msgid "Copy the selected folders to the clipboard."
+msgstr "Tanlangan jildlarni vaqtinçalik xotiraga nusxalaş."
+
+#: standardmailactionmanager.cpp:134
+#, kde-format
+msgctxt "@title:window"
+msgid "Properties of Folder %1"
+msgstr "%1 jildining xususiyatlari"
+
+#: standardmailactionmanager.cpp:137
+#, kde-format
+msgid "Delete Folder"
+msgid_plural "Delete %1 Folders"
+msgstr[0] "Jildni öçiriş"
+msgstr[1] "%1 ta jildni öçiriş"
+
+#: standardmailactionmanager.cpp:138 standardmailactionmanager.cpp:139
+#, kde-format
+msgid "Delete the selected folders from the account."
+msgstr "Tanlangan jildlarni hisobdan öçiriş."
+
+#: standardmailactionmanager.cpp:142
+#, kde-format
+msgid "Do you really want to delete this folder and all its sub-folders?"
+msgid_plural ""
+"Do you really want to delete %1 folders and all their sub-folders?"
+msgstr[0] ""
+"Haqiqatan ham uşbu jildni va uning barça içki jildlarini öçirmoqçimisiz?"
+msgstr[1] ""
+"Haqiqatan ham %1 ta jildni va ularning barça içki jildlarini öçirmoqçimisiz?"
+
+#: standardmailactionmanager.cpp:147
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete folder?"
+msgid_plural "Delete folders?"
+msgstr[0] "Jild öçirilsinmi?"
+msgstr[1] "Jildlar öçirilsinmi?"
+
+#: standardmailactionmanager.cpp:151
+#, kde-format
+msgid "Could not delete folder: %1"
+msgstr "Jildni öçirib bölmadi: %1"
+
+#: standardmailactionmanager.cpp:155
+#, kde-format
+msgid "Folder deletion failed"
+msgstr "Jildni öçiriş amalga oşmadi"
+
+#: standardmailactionmanager.cpp:159
+#, kde-format
+msgid "Update Folder"
+msgid_plural "Update Folders"
+msgstr[0] "Jildni yangilaş"
+msgstr[1] "Jildlarni yangilaş"
+
+#: standardmailactionmanager.cpp:161 standardmailactionmanager.cpp:162
+#, kde-format
+msgid "Update the contents of the selected folders."
+msgstr "Tanlangan jildlar mazmunini yangilaş."
+
+#: standardmailactionmanager.cpp:165
+#, kde-format
+msgid "Cut Folder"
+msgid_plural "Cut %1 Folders"
+msgstr[0] "Jildni kesib oliş"
+msgstr[1] "%1 ta jildni kesib oliş"
+
+#: standardmailactionmanager.cpp:166 standardmailactionmanager.cpp:167
+#, kde-format
+msgid "Cut the selected folders from the account."
+msgstr "Tanlangan jildlarni hisobdan qirqib oliş."
+
+#: standardmailactionmanager.cpp:170
+#, kde-format
+msgid "Folder Properties"
+msgstr "Jild xususiyatlari"
+
+#: standardmailactionmanager.cpp:172 standardmailactionmanager.cpp:174
+#, kde-format
+msgid "Open a dialog to edit the properties of the selected folder."
+msgstr "Tanlangan jild xususiyatlarini tahrirlaş uçun muloqot oynasini oçiş."
+
+#: standardmailactionmanager.cpp:177
+#, kde-format
+msgid "Copy Message"
+msgid_plural "Copy %1 Messages"
+msgstr[0] "Xabarni nusxalaş"
+msgstr[1] "%1 ta xabarni nusxalaş"
+
+#: standardmailactionmanager.cpp:178 standardmailactionmanager.cpp:179
+#, kde-format
+msgid "Copy the selected messages to the clipboard."
+msgstr "Tanlangan xabarlarni vaqtinçalik xotiraga nusxalaş."
+
+#: standardmailactionmanager.cpp:182
+#, kde-format
+msgid "Delete Message"
+msgid_plural "Delete %1 Messages"
+msgstr[0] "Xabarni öçiriş"
+msgstr[1] "%1 ta xabarni öçiriş"
+
+#: standardmailactionmanager.cpp:183 standardmailactionmanager.cpp:184
+#, kde-format
+msgid "Delete the selected messages from the folder."
+msgstr "Tanlangan xabarlarni jilddan öçiriş."
+
+#: standardmailactionmanager.cpp:187
+#, kde-format
+msgid "Do you really want to delete the selected message?"
+msgid_plural "Do you really want to delete %1 messages?"
+msgstr[0] "Haqiqatan ham tanlangan xabarni öçirmoqçimisiz?"
+msgstr[1] "Haqiqatan ham %1 ta xabarni öçirmoqçimisiz?"
+
+#: standardmailactionmanager.cpp:191
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Message?"
+msgid_plural "Delete Messages?"
+msgstr[0] "Xabar öçirilsinmi?"
+msgstr[1] "Xabarlar öçirilsinmi?"
+
+#: standardmailactionmanager.cpp:193
+#, kde-format
+msgid "Could not delete message: %1"
+msgstr "Xabarni öçirib bölmadi: %1"
+
+#: standardmailactionmanager.cpp:195
+#, kde-format
+msgid "Message deletion failed"
+msgstr "Xabarni öçiriş amalga oşmadi"
+
+#: standardmailactionmanager.cpp:198
+#, kde-format
+msgid "Cut Message"
+msgid_plural "Cut %1 Messages"
+msgstr[0] "Xabarni kesib oliş"
+msgstr[1] "%1 ta xabarni kesib oliş"
+
+#: standardmailactionmanager.cpp:199 standardmailactionmanager.cpp:200
+#, kde-format
+msgid "Cut the selected message from the folder."
+msgstr "Tanlangan xabarni jilddan qirqib oliş."
+
+#: standardmailactionmanager.cpp:203
+#, kde-format
+msgid "Add &Account…"
+msgstr "&Hisob qöşiş…"
+
+#: standardmailactionmanager.cpp:205
+#, kde-format
+msgid ""
+"Add a new account<p>You will be presented with a dialog where you can select "
+"the type of the account that shall be added.</p>"
+msgstr ""
+"Yangi hisob qöşiş<p>Sizga qöşiladigan hisob turini tanlaşingiz mumkin bölgan "
+"muloqot oynasi körsatiladi.</p>"
+
+#: standardmailactionmanager.cpp:208
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Account"
+msgstr "Hisob qöşiş"
+
+#: standardmailactionmanager.cpp:212
+#, kde-format
+msgid "Could not create account: %1"
+msgstr "Hisob yaratib bölmadi: %1"
+
+#: standardmailactionmanager.cpp:214
+#, kde-format
+msgid "Account creation failed"
+msgstr "Hisob yaratiş amalga oşmadi"
+
+#: standardmailactionmanager.cpp:217
+#, kde-format
+msgid "&Delete Account"
+msgid_plural "&Delete %1 Accounts"
+msgstr[0] "Hisobni &öçiriş"
+msgstr[1] "%1 ta hisobni &öçiriş"
+
+#: standardmailactionmanager.cpp:219
+#, kde-format
+msgid ""
+"Delete the selected accounts<p>The currently selected accounts will be "
+"deleted, along with all the messages they contain.</p>"
+msgstr ""
+"Tanlangan hisoblarni öçiriş<p>Hozirda tanlangan hisoblar ulardagi barça "
+"xabarlar bilan birga öçiriladi.</p>"
+
+#: standardmailactionmanager.cpp:224
+#, kde-format
+msgid "Do you really want to delete this account?"
+msgid_plural "Do you really want to delete %1 accounts?"
+msgstr[0] "Haqiqatan ham uşbu hisobni öçirmoqçimisiz?"
+msgstr[1] "Haqiqatan ham %1 ta hisobni öçirmoqçimisiz?"
+
+#: standardmailactionmanager.cpp:228
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Account?"
+msgid_plural "Delete Accounts?"
+msgstr[0] "Hisob öçirilsinmi?"
+msgstr[1] "Hisoblar öçirilsinmi?"
+
+#: standardmailactionmanager.cpp:231
+#, kde-format
+msgid "Account Properties…"
+msgstr "Hisob xususiyatlari…"
+
+#: standardmailactionmanager.cpp:233
+#, kde-format
+msgid "Open a dialog to edit properties of the selected account."
+msgstr "Tanlangan hisob xususiyatlarini tahrirlaş uçun muloqot oynasini oçiş."
+
+#: standardmailactionmanager.cpp:236
+#, kde-format
+msgid "Update Account"
+msgid_plural "Update %1 Accounts"
+msgstr[0] "Hisobni yangilaş"
+msgstr[1] "%1 ta hisobni yangilaş"
+
+#: standardmailactionmanager.cpp:238
+#, kde-format
+msgid "Updates the content of all folders of the selected accounts."
+msgstr "Tanlangan hisoblarning barça jildlari mazmunini yangilaydi."
+
+#: standardmailactionmanager.cpp:242
+#, kde-format
+msgid "Update This Folder and All Its Subfolders"
+msgid_plural "Update These Folders and All Their Subfolders"
+msgstr[0] "Uşbu jildni va uning barça içki jildlarini yangilaş"
+msgstr[1] "Uşbu jildlarni va ularning barça içki jildlarini yangilaş"
+
+#: standardmailactionmanager.cpp:245 standardmailactionmanager.cpp:247
+#, kde-format
+msgid "Update the contents of the selected folders and all their subfolders."
+msgstr "Tanlangan jildlar va ularning barça quyi jildlari mazmunini yangilaş."
+
+#: standardmailactionmanager.cpp:250
+#, kde-format
+msgid "Could not paste message: %1"
+msgstr "Xabarni joylaştirib bölmadi: %1"
+
+#: standardmailactionmanager.cpp:252
+#, kde-format
+msgid "Paste failed"
+msgstr "Joylaştiriş amalga oşmadi"
+
+#: standardmailactionmanager.cpp:318
+#, kde-format
+msgid "Remove Important Mark"
+msgstr "Muhim belgisini olib taşlaş"
+
+#: standardmailactionmanager.cpp:320 standardmailactionmanager.cpp:725
+#, kde-format
+msgid "&Mark Message as Important"
+msgstr "Xabarni muhim deb &belgilaş"
+
+#: standardmailactionmanager.cpp:331
+#, kde-format
+msgid "Remove Action Item Mark"
+msgstr "Harakat bandi belgisini olib taşlaş"
+
+#: standardmailactionmanager.cpp:333 standardmailactionmanager.cpp:739
+#, kde-format
+msgid "&Mark Message as Action Item"
+msgstr "Xabarni harakat bandi deb &belgilaş"
+
+#: standardmailactionmanager.cpp:695
+#, kde-format
+msgid "&Mark Message as Read"
+msgstr "Xabarni öqilgan deb &belgilaş"
+
+#: standardmailactionmanager.cpp:696
+#, kde-format
+msgid "Mark as Read"
+msgstr "Öqilgan deb belgilaş"
+
+#: standardmailactionmanager.cpp:697 standardmailactionmanager.cpp:698
+#, kde-format
+msgid "Mark selected messages as read."
+msgstr "Tanlangan xabarlarni öqilgan deb belgilaş."
+
+#: standardmailactionmanager.cpp:710
+#, kde-format
+msgid "&Mark Message as Unread"
+msgstr "Xabarni öqilmagan deb &belgilaş"
+
+#: standardmailactionmanager.cpp:711
+#, kde-format
+msgid "Mark as Unread"
+msgstr "Öqilmagan deb belgilaş"
+
+#: standardmailactionmanager.cpp:712 standardmailactionmanager.cpp:713
+#, kde-format
+msgid "Mark selected messages as unread."
+msgstr "Tanlangan xabarlarni öqilmagan deb belgilaş."
+
+#: standardmailactionmanager.cpp:726
+#, kde-format
+msgid "Mark as Important"
+msgstr "Muhim deb belgilaş"
+
+#: standardmailactionmanager.cpp:727
+#, kde-format
+msgid "Mark selected messages as important."
+msgstr "Tanlangan xabarlarni muhim deb belgilaş."
+
+#: standardmailactionmanager.cpp:740
+#, kde-format
+msgid "Mark as Action Item"
+msgstr "Harakat bandi deb belgilaş"
+
+#: standardmailactionmanager.cpp:741 standardmailactionmanager.cpp:742
+#, kde-format
+msgid "Mark selected messages as action items."
+msgstr "Tanlangan xabarlarni harakat bandi deb belgilaş."
+
+#: standardmailactionmanager.cpp:753
+#, kde-format
+msgid "Mark &All Messages as Read"
+msgstr "&Barça xabarlarni öqilgan deb belgilaş"
+
+#: standardmailactionmanager.cpp:754
+#, kde-format
+msgid "Mark All as Read"
+msgstr "Barçasini öqilgan deb belgilaş"
+
+#: standardmailactionmanager.cpp:755 standardmailactionmanager.cpp:756
+#, kde-format
+msgid "Mark all messages as read."
+msgstr "Barça xabarlarni öqilgan deb belgilaş."
+
+#: standardmailactionmanager.cpp:767
+#, kde-format
+msgid "Mark &All Messages as Read Recursively"
+msgstr "&Barça xabarlarni rekursiv öqilgan deb belgilaş"
+
+#: standardmailactionmanager.cpp:768
+#, kde-format
+msgid "Mark All as Read Recursively"
+msgstr "Barçasini rekursiv öqilgan deb belgilaş"
+
+#: standardmailactionmanager.cpp:769 standardmailactionmanager.cpp:770
+#, kde-format
+msgid "Mark all messages as read recursively."
+msgstr "Barça xabarlarni rekursiv öqilgan deb belgilaş."
+
+#: standardmailactionmanager.cpp:781
+#, kde-format
+msgid "Mark &All Messages as Unread"
+msgstr "&Barça xabarlarni öqilmagan deb belgilaş"
+
+#: standardmailactionmanager.cpp:782
+#, kde-format
+msgid "Mark All as Unread"
+msgstr "Barçasini öqilmagan deb belgilaş"
+
+#: standardmailactionmanager.cpp:783 standardmailactionmanager.cpp:784
+#, kde-format
+msgid "Mark all messages as unread."
+msgstr "Barça xabarlarni öqilmagan deb belgilaş."
+
+#: standardmailactionmanager.cpp:795
+#, kde-format
+msgid "Mark &All Messages as Important"
+msgstr "&Barça xabarlarni muhim deb belgilaş"
+
+#: standardmailactionmanager.cpp:796
+#, kde-format
+msgid "Mark All as Important"
+msgstr "Barçasini muhim deb belgilaş"
+
+#: standardmailactionmanager.cpp:797 standardmailactionmanager.cpp:798
+#, kde-format
+msgid "Mark all messages as important."
+msgstr "Barça xabarlarni muhim deb belgilaş."
+
+#: standardmailactionmanager.cpp:808
+#, kde-format
+msgid "Mark All as Action Item"
+msgstr "Barçasini harakat bandi deb belgilaş"
+
+#: standardmailactionmanager.cpp:809
+#, kde-format
+msgid "Mark &All Messages as Action Item"
+msgstr "&Barça xabarlarni harakat bandi deb belgilaş"
+
+#: standardmailactionmanager.cpp:811 standardmailactionmanager.cpp:812
+#, kde-format
+msgid "Mark all messages as action items."
+msgstr "Barça xabarlarni harakat bandi deb belgilaş."
+
+#: standardmailactionmanager.cpp:823
+#, kde-format
+msgid "Move to &Trash"
+msgstr "&Savatçaga ötkaziş"
+
+#: standardmailactionmanager.cpp:825 standardmailactionmanager.cpp:826
+#, kde-format
+msgid "Move selected messages to the trash folder."
+msgstr "Tanlangan xabarlarni savatça jildiga ötkaziş."
+
+#: standardmailactionmanager.cpp:836
+#, kde-format
+msgid "Move All to &Trash"
+msgstr "Barçasini &savatçaga ötkaziş"
+
+#: standardmailactionmanager.cpp:837 standardmailactionmanager.cpp:838
+#, kde-format
+msgid "Move all messages to the trash folder."
+msgstr "Barça xabarlarni savatça jildiga ötkaziş."
+
+#: standardmailactionmanager.cpp:847
+#, kde-format
+msgid "Remove &Duplicate Messages"
+msgstr "&Takroriy xabarlarni olib taşlaş"
+
+#: standardmailactionmanager.cpp:848 standardmailactionmanager.cpp:849
+#, kde-format
+msgid "Remove duplicate messages."
+msgstr "Takroriy xabarlarni olib taşlaş."
+
+#: standardmailactionmanager.cpp:859
+#, kde-format
+msgid "Empty All &Trash Folders"
+msgstr "Barça &savatça jildlarini tozalaş"
+
+#: standardmailactionmanager.cpp:860 standardmailactionmanager.cpp:861
+#, kde-format
+msgid "Permanently delete all messages from all trash folders."
+msgstr "Barça savatça jildlaridagi barça xabarlarni butunlay öçiriş."
+
+#: standardmailactionmanager.cpp:870
+#, kde-format
+msgid "E&mpty Trash"
+msgstr "Savatçani &tozalaş"
+
+#: standardmailactionmanager.cpp:871 standardmailactionmanager.cpp:872
+#, kde-format
+msgid "Permanently delete all messages from the trash folder."
+msgstr "Savatça jildidagi barça xabarlarni butunlay öçiriş."
