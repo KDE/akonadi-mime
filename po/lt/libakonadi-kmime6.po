@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: libakonadi-kmime\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:08+0000\n"
-"PO-Revision-Date: 2025-01-24 01:28+0200\n"
+"PO-Revision-Date: 2026-12-05 14:00+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #: emptytrashcommand.cpp:46
 #, kde-format
@@ -112,7 +112,7 @@ msgstr "-"
 #: messagequeuebatchjob.cpp:76
 #, kde-format
 msgid "No messages to queue."
-msgstr ""
+msgstr "Nėra laiškų, kuriuos statyti į eilę."
 
 #: messagequeuebatchjob.cpp:97
 #, kde-format
@@ -125,10 +125,9 @@ msgid "Message has no recipients."
 msgstr "Laiške nėra gavėjų."
 
 #: messagequeuebatchjob.cpp:101
-#, fuzzy, kde-format
-#| msgid "Message has no recipients."
+#, kde-format
 msgid "Message has no transport."
-msgstr "Laiške nėra gavėjų."
+msgstr "Laiškas neturi jokio perdavimo."
 
 #: messagequeuebatchjob.cpp:103
 #, kde-format
