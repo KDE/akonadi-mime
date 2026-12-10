@@ -542,7 +542,7 @@ public:
             return;
         }
 
-        if (mCollectionSelectionModel->selection().indexes().isEmpty()) {
+        if (!mCollectionSelectionModel->hasSelection()) {
             return;
         }
 
@@ -561,7 +561,7 @@ public:
             return;
         }
 
-        if (mCollectionSelectionModel->selection().indexes().isEmpty()) {
+        if (!mCollectionSelectionModel->hasSelection()) {
             return;
         }
 
@@ -615,7 +615,7 @@ public:
             return;
         }
 
-        if (mCollectionSelectionModel->selection().indexes().isEmpty()) {
+        if (!mCollectionSelectionModel->hasSelection()) {
             return;
         }
 
