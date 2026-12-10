@@ -154,7 +154,6 @@ namespace
 {
 bool dummyMDNStateAttribute()
 {
-    using namespace Akonadi;
     Akonadi::AttributeFactory::registerAttribute<MDNStateAttribute>();
     return true;
 }
