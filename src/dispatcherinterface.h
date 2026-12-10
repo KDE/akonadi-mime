@@ -65,4 +65,4 @@ public:
     */
     void dispatchManualTransport(int transportId);
 };
-} // namespace MailTransport
+} // namespace Akonadi
