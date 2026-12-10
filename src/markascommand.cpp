@@ -27,7 +27,7 @@ public:
     Akonadi::MessageStatus mTargetStatus;
     int mMarkJobCount = 0;
     int mFolderListJobCount = 0;
-    int mInvertMark = 0;
+    bool mInvertMark = false;
     bool mRecursive = false;
 };
 
