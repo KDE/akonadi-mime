@@ -118,10 +118,9 @@ msgid "Message has no recipients."
 msgstr "信件没有收件人。"
 
 #: messagequeuebatchjob.cpp:101
-#, fuzzy, kde-format
-#| msgid "Message has no recipients."
+#, kde-format
 msgid "Message has no transport."
-msgstr "信件没有收件人。"
+msgstr ""
 
 #: messagequeuebatchjob.cpp:103
 #, kde-format

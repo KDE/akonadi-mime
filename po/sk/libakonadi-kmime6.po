@@ -107,7 +107,7 @@ msgstr "-"
 #: messagequeuebatchjob.cpp:76
 #, kde-format
 msgid "No messages to queue."
-msgstr ""
+msgstr "Žiadne správy na zaradenie do frontu."
 
 #: messagequeuebatchjob.cpp:97
 #, kde-format
@@ -120,10 +120,9 @@ msgid "Message has no recipients."
 msgstr "Správa nemá žiadnych príjemcov."
 
 #: messagequeuebatchjob.cpp:101
-#, fuzzy, kde-format
-#| msgid "Message has no recipients."
+#, kde-format
 msgid "Message has no transport."
-msgstr "Správa nemá žiadnych príjemcov."
+msgstr "Správa nemá žiadny transport."
 
 #: messagequeuebatchjob.cpp:103
 #, kde-format
