@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-mime\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:08+0000\n"
-"PO-Revision-Date: 2025-01-27 17:36+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -108,7 +109,7 @@ msgstr "—"
 #: messagequeuebatchjob.cpp:76
 #, kde-format
 msgid "No messages to queue."
-msgstr ""
+msgstr "Nav vēstuļu, ko ievietot rindā."
 
 #: messagequeuebatchjob.cpp:97
 #, kde-format
@@ -118,18 +119,17 @@ msgstr "Tukša vēstule."
 #: messagequeuebatchjob.cpp:99
 #, kde-format
 msgid "Message has no recipients."
-msgstr "Vēstulei nav saņēmēju"
+msgstr "Vēstulei nav saņēmēju."
 
 #: messagequeuebatchjob.cpp:101
-#, fuzzy, kde-format
-#| msgid "Message has no recipients."
+#, kde-format
 msgid "Message has no transport."
-msgstr "Vēstulei nav saņēmēju"
+msgstr "Vēstulei nav norādīts transports."
 
 #: messagequeuebatchjob.cpp:103
 #, kde-format
 msgid "Message has invalid sent-mail folder."
-msgstr "Vēstulei ir nederīga nosūtītā e-pasta mape."
+msgstr "Vēstulei ir nederīga nosūtīto vēstuļu mape."
 
 #: removeduplicatesjob.cpp:42
 #, kde-format
@@ -257,9 +257,9 @@ msgstr "Dzēst atlasītās konta mapes."
 msgid "Do you really want to delete this folder and all its sub-folders?"
 msgid_plural ""
 "Do you really want to delete %1 folders and all their sub-folders?"
-msgstr[0] "Vai tiešām vēlaties dzēst šo %1 mapi un visas tās apakšmapes"
-msgstr[1] "Vai tiešām vēlaties dzēst šīs %1 mapes un visas tās apakšmapes"
-msgstr[2] "Vai tiešām vēlaties dzēst šīs %1 mapes un visas tās apakšmapes"
+msgstr[0] "Vai tiešām vēlaties dzēst šo %1 mapi un visas tās apakšmapes?"
+msgstr[1] "Vai tiešām vēlaties dzēst šīs %1 mapes un visas to apakšmapes?"
+msgstr[2] "Vai tiešām vēlaties dzēst šīs %1 mapes un visas to apakšmapes?"
 
 #: standardmailactionmanager.cpp:147
 #, kde-format
@@ -291,7 +291,7 @@ msgstr[2] "Atjaunināt mapes"
 #: standardmailactionmanager.cpp:161 standardmailactionmanager.cpp:162
 #, kde-format
 msgid "Update the contents of the selected folders."
-msgstr "Atjaunināt atlasītās mapes saturu."
+msgstr "Atjaunināt atlasīto mapju saturu."
 
 #: standardmailactionmanager.cpp:165
 #, kde-format
@@ -304,7 +304,7 @@ msgstr[2] "Izgriezt %1 mapju"
 #: standardmailactionmanager.cpp:166 standardmailactionmanager.cpp:167
 #, kde-format
 msgid "Cut the selected folders from the account."
-msgstr "Izgriezt atlasītās konta mapes"
+msgstr "Izgriezt atlasītās konta mapes."
 
 #: standardmailactionmanager.cpp:170
 #, kde-format
@@ -340,15 +340,15 @@ msgstr[2] "Dzēst %1 vēstuļu"
 #: standardmailactionmanager.cpp:183 standardmailactionmanager.cpp:184
 #, kde-format
 msgid "Delete the selected messages from the folder."
-msgstr "Izdzēst atlasītās vēstules šajā mapē."
+msgstr "Dzēst atlasītās vēstules no mapes."
 
 #: standardmailactionmanager.cpp:187
 #, kde-format
 msgid "Do you really want to delete the selected message?"
 msgid_plural "Do you really want to delete %1 messages?"
-msgstr[0] "Vai tiešām vēlaties dzēst %1 atlasīto vēstuli"
-msgstr[1] "Vai tiešām vēlaties dzēst %1 atlasītās vēstules"
-msgstr[2] "Vai tiešām vēlaties dzēst %1 atlasīto vēstuļu"
+msgstr[0] "Vai tiešām vēlaties dzēst %1 atlasīto vēstuli?"
+msgstr[1] "Vai tiešām vēlaties dzēst %1 atlasītās vēstules?"
+msgstr[2] "Vai tiešām vēlaties dzēst %1 atlasīto vēstuļu?"
 
 #: standardmailactionmanager.cpp:191
 #, kde-format
@@ -380,7 +380,7 @@ msgstr[2] "Izgriezt %1 vēstuļu"
 #: standardmailactionmanager.cpp:199 standardmailactionmanager.cpp:200
 #, kde-format
 msgid "Cut the selected message from the folder."
-msgstr "Izgriezt atlasītās vēstules šajā mapē."
+msgstr "Izgriezt atlasīto vēstuli no mapes."
 
 #: standardmailactionmanager.cpp:203
 #, kde-format
@@ -426,7 +426,7 @@ msgid ""
 "Delete the selected accounts<p>The currently selected accounts will be "
 "deleted, along with all the messages they contain.</p>"
 msgstr ""
-"Dzēst atlasītos kontus<p>Šobrīd atlasīto konti tiks dzēsti kopā ar visām "
+"Dzēst atlasītos kontus<p>Šobrīd atlasītie konti tiks dzēsti kopā ar visām "
 "tajos esošajām vēstulēm.</p>"
 
 #: standardmailactionmanager.cpp:224
@@ -442,9 +442,9 @@ msgstr[2] "Vai tiešām vēlaties dzēst šos %1 kontus?"
 msgctxt "@title:window"
 msgid "Delete Account?"
 msgid_plural "Delete Accounts?"
-msgstr[0] "Dzēst kontu?"
-msgstr[1] "Dzēst kontus?"
-msgstr[2] "Dzēst kontus?"
+msgstr[0] "Vai dzēst kontu?"
+msgstr[1] "Vai dzēst kontus?"
+msgstr[2] "Vai dzēst kontus?"
 
 #: standardmailactionmanager.cpp:231
 #, kde-format
@@ -467,15 +467,15 @@ msgstr[2] "Atjaunināt %1 kontu"
 #: standardmailactionmanager.cpp:238
 #, kde-format
 msgid "Updates the content of all folders of the selected accounts."
-msgstr "Atjaunina visu atlasītā konta mapju saturu."
+msgstr "Atjaunina visu atlasīto kontu mapju saturu."
 
 #: standardmailactionmanager.cpp:242
 #, kde-format
 msgid "Update This Folder and All Its Subfolders"
 msgid_plural "Update These Folders and All Their Subfolders"
 msgstr[0] "Atjaunināt šo mapi un visas tās apakšmapes"
-msgstr[1] "Atjaunināt šīs mapes un visas tās apakšmapes"
-msgstr[2] "Atjaunināt šīs mapes un visas tās apakšmapes"
+msgstr[1] "Atjaunināt šīs mapes un visas to apakšmapes"
+msgstr[2] "Atjaunināt šīs mapes un visas to apakšmapes"
 
 #: standardmailactionmanager.cpp:245 standardmailactionmanager.cpp:247
 #, kde-format
@@ -485,7 +485,7 @@ msgstr "Atjaunināt atlasīto mapju un visu to apakšmapju saturu."
 #: standardmailactionmanager.cpp:250
 #, kde-format
 msgid "Could not paste message: %1"
-msgstr "Neizdevās ielīmēt vēstules: %1"
+msgstr "Neizdevās ielīmēt vēstuli: %1"
 
 #: standardmailactionmanager.cpp:252
 #, kde-format
@@ -500,17 +500,17 @@ msgstr "Noņemt atzīmi „Svarīgi“"
 #: standardmailactionmanager.cpp:320 standardmailactionmanager.cpp:725
 #, kde-format
 msgid "&Mark Message as Important"
-msgstr "&Atzīmē vēstuli kā svarīgu"
+msgstr "&Atzīmēt vēstuli kā svarīgu"
 
 #: standardmailactionmanager.cpp:331
 #, kde-format
 msgid "Remove Action Item Mark"
-msgstr "Noņemt „Veicamas darbības“ atzīmi"
+msgstr "Noņemt atzīmi „Veicama darbība“"
 
 #: standardmailactionmanager.cpp:333 standardmailactionmanager.cpp:739
 #, kde-format
 msgid "&Mark Message as Action Item"
-msgstr "&Atzīmēt vēstuli ar „Veicama darbība“ atzīmi"
+msgstr "&Atzīmēt vēstuli kā „Veicama darbība“"
 
 #: standardmailactionmanager.cpp:695
 #, kde-format
@@ -550,17 +550,17 @@ msgstr "Atzīmēt kā svarīgu"
 #: standardmailactionmanager.cpp:727
 #, kde-format
 msgid "Mark selected messages as important."
-msgstr "Atzīmēt atlasītās vēstules kā svarīgas"
+msgstr "Atzīmēt atlasītās vēstules kā svarīgas."
 
 #: standardmailactionmanager.cpp:740
 #, kde-format
 msgid "Mark as Action Item"
-msgstr "Atzīmēt kā „Veicama darbībā“"
+msgstr "Atzīmēt kā „Veicama darbība“"
 
 #: standardmailactionmanager.cpp:741 standardmailactionmanager.cpp:742
 #, kde-format
 msgid "Mark selected messages as action items."
-msgstr "Atzīmēt atlasītās vēstules kā tādas, ar kurām veicamas darbības."
+msgstr "Atzīmēt atlasītās vēstules kā „Veicama darbība“."
 
 #: standardmailactionmanager.cpp:753
 #, kde-format
@@ -625,17 +625,17 @@ msgstr "Atzīmēt visas vēstules kā svarīgas."
 #: standardmailactionmanager.cpp:808
 #, kde-format
 msgid "Mark All as Action Item"
-msgstr "Atzīmēt visas kā darbības"
+msgstr "Atzīmēt visas kā „Veicama darbība“"
 
 #: standardmailactionmanager.cpp:809
 #, kde-format
 msgid "Mark &All Messages as Action Item"
-msgstr "Atzīmēt &visas vēstules kā tādas, kurām nepieciešama darbība"
+msgstr "Atzīmēt &visas vēstules kā „Veicama darbība“"
 
 #: standardmailactionmanager.cpp:811 standardmailactionmanager.cpp:812
 #, kde-format
 msgid "Mark all messages as action items."
-msgstr "Atzīmēt visas vēstules kā darbības"
+msgstr "Atzīmēt visas vēstules kā „Veicama darbība“."
 
 #: standardmailactionmanager.cpp:823
 #, kde-format
@@ -660,12 +660,12 @@ msgstr "Pārvietot visas vēstules uz atkritnes mapi."
 #: standardmailactionmanager.cpp:847
 #, kde-format
 msgid "Remove &Duplicate Messages"
-msgstr "Noņemt &dublējošās vēstules"
+msgstr "Noņemt &dublētās vēstules"
 
 #: standardmailactionmanager.cpp:848 standardmailactionmanager.cpp:849
 #, kde-format
 msgid "Remove duplicate messages."
-msgstr "Noņemt dublējošās vēstules."
+msgstr "Noņemt dublētās vēstules."
 
 #: standardmailactionmanager.cpp:859
 #, kde-format
@@ -675,7 +675,7 @@ msgstr "Iztukšot visas &atkritnes mapes"
 #: standardmailactionmanager.cpp:860 standardmailactionmanager.cpp:861
 #, kde-format
 msgid "Permanently delete all messages from all trash folders."
-msgstr "Neatgriezeniski dzēst visas vēstules no atkritnes mapēm."
+msgstr "Neatgriezeniski dzēst visas vēstules no visām atkritnes mapēm."
 
 #: standardmailactionmanager.cpp:870
 #, kde-format
