@@ -13,6 +13,7 @@
 #include "emptytrashcommand.h"
 #include "errorattribute.h"
 #include "filteractionjob_p.h"
+#include "imapaclattribute.h"
 #include "markascommand.h"
 #include "markascommandhelper_p.h"
 #include "mdnstateattribute.h"

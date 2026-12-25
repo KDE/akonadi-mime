@@ -51,6 +51,10 @@ ecm_add_test(newmailnotifierattributetest.cpp newmailnotifierattributetest.h
     LINK_LIBRARIES KPim6::AkonadiMime KPim6::AkonadiCore Qt::Test
     TEST_NAME newmailnotifierattributetest
 )
+ecm_add_test(imapaclattributetest.cpp imapaclattributetest.h
+    LINK_LIBRARIES KPim6::AkonadiMime KPim6::AkonadiCore KPim6::IMAP Qt::Test
+    TEST_NAME imapaclattributetest
+)
 ecm_add_test(pop3resourceattributetest.cpp pop3resourceattributetest.h
     LINK_LIBRARIES KPim6::AkonadiMime KPim6::AkonadiCore Qt::Test
     TEST_NAME pop3resourceattributetest

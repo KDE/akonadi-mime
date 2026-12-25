@@ -34,6 +34,8 @@ set(akonadimime_SRCS
     specialmailcollections.cpp
     specialmailcollectionsrequestjob.cpp
     specialmailcollectionsdiscoveryjob.cpp
+    imapaclattribute.cpp
+    imapaclattribute.h
     messagefolderattribute.cpp
     messagemodel.cpp
     messageparts.cpp
@@ -142,6 +144,7 @@ target_link_libraries(
     KPim6AkonadiMime
     PUBLIC
         KPim6::AkonadiCore
+        KPim6::IMAP
         KF6::Mime
     PRIVATE
         KPim6::AkonadiWidgets
@@ -169,6 +172,7 @@ ecm_generate_headers(AkonadiMime_CamelCase_HEADERS
 
     AddressAttribute
     CommandBase
+    ImapAclAttribute
     MDNStateAttribute
     MessageFlags
     MessageFolderAttribute

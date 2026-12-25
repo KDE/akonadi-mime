@@ -8,6 +8,7 @@
 
 #include "dispatchmodeattribute.h"
 #include "errorattribute.h"
+#include "imapaclattribute.h"
 #include "sentactionattribute.h"
 #include "sentbehaviourattribute.h"
 #include "transportattribute.h"
@@ -25,6 +26,7 @@ bool messagefolder_dummy()
     Akonadi::AttributeFactory::registerAttribute<Akonadi::SentActionAttribute>();
     Akonadi::AttributeFactory::registerAttribute<Akonadi::SentBehaviourAttribute>();
     Akonadi::AttributeFactory::registerAttribute<Akonadi::TransportAttribute>();
+    Akonadi::AttributeFactory::registerAttribute<Akonadi::ImapAclAttribute>();
     return true;
 }
 
