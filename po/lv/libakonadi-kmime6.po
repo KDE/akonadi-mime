@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: akonadi-mime\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 01:08+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -314,7 +314,7 @@ msgstr "Mapes īpašības"
 #: standardmailactionmanager.cpp:172 standardmailactionmanager.cpp:174
 #, kde-format
 msgid "Open a dialog to edit the properties of the selected folder."
-msgstr "Atvērt lodziņu, kurā rediģēt atlasītās mapes īpašības."
+msgstr "Atvērt dialoglodziņu, kurā rediģēt atlasītās mapes īpašības."
 
 #: standardmailactionmanager.cpp:177
 #, kde-format
@@ -393,7 +393,7 @@ msgid ""
 "Add a new account<p>You will be presented with a dialog where you can select "
 "the type of the account that shall be added.</p>"
 msgstr ""
-"Pievienot jaunu kontu<p>Atvērsies lodziņš, kurā varēsiet izvēlēties "
+"Pievienot jaunu kontu<p>Atvērsies dialoglodziņš, kurā varēsiet izvēlēties "
 "pievienojamā konta veidu.</p>"
 
 #: standardmailactionmanager.cpp:208
@@ -454,7 +454,7 @@ msgstr "Konta īpašības…"
 #: standardmailactionmanager.cpp:233
 #, kde-format
 msgid "Open a dialog to edit properties of the selected account."
-msgstr "Atvērt lodziņu, lai rediģētu atlasītā konta īpašības."
+msgstr "Atvērt dialoglodziņu, lai rediģētu atlasītā konta īpašības."
 
 #: standardmailactionmanager.cpp:236
 #, kde-format
