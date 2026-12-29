@@ -16,7 +16,6 @@
 #include <KCompositeJob>
 
 #include <Akonadi/AddressAttribute>
-#include <Akonadi/Collection>
 
 #include <KMime/Message>
 

@@ -7,10 +7,10 @@
 
 #pragma once
 
-#include <Akonadi/AgentManager>
-#include <Akonadi/Job>
+#include <Akonadi/AgentInstance>
 
 #include <QElapsedTimer>
+#include <QObject>
 
 class MakeTest : public QObject
 {
