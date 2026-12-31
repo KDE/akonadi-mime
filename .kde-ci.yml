@@ -14,3 +14,4 @@ Options:
  require-passing-tests-on: ['Linux', 'FreeBSD']
  allow-failing-tests-on: ['Windows']
  enable-lsan: True
+ enable-ubsan: true
