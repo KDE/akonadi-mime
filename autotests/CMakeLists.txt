@@ -68,3 +68,19 @@ ecm_add_test(mdnstateattributetest.cpp mdnstateattributetest.h
     LINK_LIBRARIES KPim6::AkonadiMime KPim6::AkonadiCore Qt::Test
     TEST_NAME mdnstateattributetest
 )
+
+if(ENABLE_PCH)
+    target_precompile_headers(
+        addressattributetest
+        PRIVATE
+            <QDebug>
+            <QTest>
+            <Akonadi/Attribute>
+    )
+    target_precompile_headers(imapaclattributetest REUSE_FROM addressattributetest)
+    target_precompile_headers(mailserializerplugintest REUSE_FROM addressattributetest)
+    target_precompile_headers(mailserializertest REUSE_FROM addressattributetest)
+    target_precompile_headers(mdnstateattributetest REUSE_FROM addressattributetest)
+    target_precompile_headers(newmailnotifierattributetest REUSE_FROM addressattributetest)
+    target_precompile_headers(pop3resourceattributetest REUSE_FROM addressattributetest)
+endif()

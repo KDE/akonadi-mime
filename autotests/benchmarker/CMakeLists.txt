@@ -31,6 +31,17 @@ target_link_libraries(
     Qt::DBus
 )
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        akonadi_benchmarker
+        PRIVATE
+            <QDebug>
+            <QElapsedTimer>
+            <QObject>
+            <Akonadi/AgentInstance>
+    )
+endif()
+
 install(
     TARGETS
         akonadi_benchmarker

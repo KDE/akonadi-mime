@@ -154,6 +154,18 @@ target_link_libraries(
         Qt::DBus
 )
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        KPim6AkonadiMime
+        PRIVATE
+            <QByteArray>
+            <QDebug>
+            <QObject>
+            <QString>
+            <Akonadi/Attribute>
+    )
+endif()
+
 set_target_properties(
     KPim6AkonadiMime
     PROPERTIES
